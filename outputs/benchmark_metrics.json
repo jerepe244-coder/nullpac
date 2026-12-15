@@ -1,0 +1,200 @@
+{
+  "config": {
+    "fs_hz": 1000.0,
+    "duration_s": 10.0,
+    "low_band_hz": [
+      4.0,
+      9.0
+    ],
+    "high_band_hz": [
+      55.0,
+      90.0
+    ],
+    "M_harm": 25,
+    "K_spline": 40,
+    "n_bins": 18,
+    "n_iter": 3,
+    "eta": 0.8,
+    "ridge": 0.0001,
+    "sigma_base": 0.05
+  },
+  "gate1_false_positive": {
+    "methods": {
+      "tort": 0.1662774206315987,
+      "dmi": 0.1444407826896932,
+      "nullpac_static": 0.014832395168575698,
+      "nullpac_gn": 0.0004680410542934952
+    },
+    "attenuation_vs_tort": 355.26246919213816,
+    "pass": true
+  },
+  "gate2_true_pac": {
+    "methods": {
+      "tort": 0.07466413700554926,
+      "dmi": 0.07521664759716885,
+      "nullpac_static": 0.07559241248690707,
+      "nullpac_gn": 0.07550257541154953
+    },
+    "preservation_pct": 101.12294662421124,
+    "cpu_time_ms": {
+      "tort": {
+        "mean_ms": 18.305184999735502,
+        "median_ms": 14.908549999745446,
+        "std_ms": 14.397787980151007
+      },
+      "dmi": {
+        "mean_ms": 13.23452000033285,
+        "median_ms": 11.845199998788303,
+        "std_ms": 4.310831194508883
+      },
+      "nullpac_static": {
+        "mean_ms": 88.8131900006556,
+        "median_ms": 44.67265000130283,
+        "std_ms": 105.01558135704227
+      },
+      "nullpac_gn": {
+        "mean_ms": 176.61686000028567,
+        "median_ms": 160.2788000000146,
+        "std_ms": 51.45703722436497
+      }
+    },
+    "pass": true
+  },
+  "gate3_extreme_stress": {
+    "mixed_superposition": {
+      "methods": {
+        "tort": 0.09970710547768988,
+        "dmi": 0.11017563974240377,
+        "nullpac_static": 0.07338621052643461,
+        "nullpac_gn": 0.06672283876118953
+      },
+      "clean_reference_tort": 0.07207989435309106,
+      "recovery_ratio_vs_clean": 0.925678920037543,
+      "pass": true
+    },
+    "noise_sweep": [
+      {
+        "sigma": 0.02,
+        "fp_tort": 0.17441922629658413,
+        "fp_dmi": 0.14946406731799972,
+        "fp_nullpac_static": 0.022830558519119803,
+        "fp_nullpac_gn": 0.0005072563332108665,
+        "fp_attenuation_vs_tort": 343.848296959711,
+        "pac_tort": 0.07938709376708857,
+        "pac_nullpac_gn": 0.08013197134083223,
+        "preservation_pct": 100.9382854799157
+      },
+      {
+        "sigma": 0.05,
+        "fp_tort": 0.16715480083093312,
+        "fp_dmi": 0.14487728354265114,
+        "fp_nullpac_static": 0.010631972042948253,
+        "fp_nullpac_gn": 0.0005873477635750274,
+        "fp_attenuation_vs_tort": 284.59255520699855,
+        "pac_tort": 0.0729348826170146,
+        "pac_nullpac_gn": 0.07378461335020796,
+        "preservation_pct": 101.16505395320281
+      },
+      {
+        "sigma": 0.1,
+        "fp_tort": 0.14427423838793993,
+        "fp_dmi": 0.13221552043429377,
+        "fp_nullpac_static": 0.010092569459671375,
+        "fp_nullpac_gn": 0.0003787696538140261,
+        "fp_attenuation_vs_tort": 380.9023160519027,
+        "pac_tort": 0.05757617046568383,
+        "pac_nullpac_gn": 0.0592100725780763,
+        "preservation_pct": 102.83780963405043
+      },
+      {
+        "sigma": 0.15,
+        "fp_tort": 0.11563386875523858,
+        "fp_dmi": 0.10865646863841914,
+        "fp_nullpac_static": 0.006472009756751494,
+        "fp_nullpac_gn": 0.00042869523068459533,
+        "fp_attenuation_vs_tort": 269.7344418098136,
+        "pac_tort": 0.04479830749579155,
+        "pac_nullpac_gn": 0.04467123471462002,
+        "preservation_pct": 99.71634468292476
+      },
+      {
+        "sigma": 0.2,
+        "fp_tort": 0.10084436357845186,
+        "fp_dmi": 0.0882713784899713,
+        "fp_nullpac_static": 0.00764095508975735,
+        "fp_nullpac_gn": 0.0006808532995390201,
+        "fp_attenuation_vs_tort": 148.11467264200635,
+        "pac_tort": 0.035563480607257746,
+        "pac_nullpac_gn": 0.03613517673192254,
+        "preservation_pct": 101.60753704334589
+      },
+      {
+        "sigma": 0.25,
+        "fp_tort": 0.08073791960848756,
+        "fp_dmi": 0.06802869873475156,
+        "fp_nullpac_static": 0.005191952885689095,
+        "fp_nullpac_gn": 0.0007611672743662554,
+        "fp_attenuation_vs_tort": 106.0711913497721,
+        "pac_tort": 0.02875733849631074,
+        "pac_nullpac_gn": 0.028683257386592397,
+        "preservation_pct": 99.7423923297775
+      }
+    ],
+    "fast_drift": {
+      "f_inst_hz": "6.0 + 1.5*sin(2*pi*0.6*t)",
+      "fp_methods": {
+        "tort": 0.1443509493220551,
+        "dmi": 0.1358455813194403,
+        "nullpac_static": 0.06763179588535712,
+        "nullpac_gn": 0.0006024101983351446
+      },
+      "fp_attenuation_vs_tort": 239.622353208813,
+      "pac_methods": {
+        "tort": 0.07081060379576623,
+        "dmi": 0.07162868852599606,
+        "nullpac_static": 0.07085035899220311,
+        "nullpac_gn": 0.07161663733844578
+      },
+      "pac_preservation_pct": 101.13829497204166,
+      "pass": true
+    },
+    "pass": true
+  },
+  "GATES": {
+    "GATE_1_FALSE_POSITIVE": {
+      "PASS": true,
+      "mi_tort": 0.166277,
+      "mi_dmi": 0.144441,
+      "mi_nullpac_static": 0.014832,
+      "mi_nullpac_gn": 0.000468,
+      "attenuation_vs_tort": 355.26,
+      "criterion": "mi_nullpac_gn < 0.002 and attenuation >= 200x"
+    },
+    "GATE_2_TRUE_PAC_AND_SPEED": {
+      "PASS": true,
+      "mi_tort": 0.074664,
+      "mi_dmi": 0.075217,
+      "mi_nullpac_static": 0.075592,
+      "mi_nullpac_gn": 0.075503,
+      "preservation_pct": 101.12,
+      "cpu_median_ms": {
+        "tort": 14.909,
+        "dmi": 11.845,
+        "nullpac_static": 44.673,
+        "nullpac_gn": 160.279
+      },
+      "criterion": "preservation_pct >= 80.0%"
+    },
+    "GATE_3_EXTREME_STRESS": {
+      "PASS": true,
+      "mixed_recovery_ratio": 0.9257,
+      "noise_sweep_max_fp_gn": 0.000761,
+      "noise_sweep_min_preservation_pct": 99.72,
+      "fast_drift_fp_gn": 0.000602,
+      "fast_drift_attenuation_vs_tort": 239.62,
+      "fast_drift_preservation_pct": 101.14,
+      "criterion": "0.75 <= mixed_ratio <= 1.25, noise_sweep FP < 0.002 & pres >= 80%, fast_drift FP < 0.002 & atten >= 200x & pres >= 80%"
+    },
+    "ALL_PASS": true
+  }
+}

@@ -1,0 +1,51 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nullpac"
+version = "0.1.0"
+description = "NullPAC-GN: Gauss-Newton harmonic nullspace projection for artifact-free Phase-Amplitude Coupling (PAC) in pure NumPy/SciPy."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+authors = [
+  { name = "jerepe244-coder", email = "jerepe244-coder@users.noreply.github.com" },
+]
+keywords = [
+  "neuroscience",
+  "phase-amplitude-coupling",
+  "signal-processing",
+  "oscillations",
+  "gauss-newton",
+  "electrophysiology",
+]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Science/Research",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Scientific/Engineering",
+]
+dependencies = [
+  "numpy>=1.24",
+  "scipy>=1.10",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=7.0",
+  "matplotlib>=3.7",
+]
+
+[project.urls]
+Homepage = "https://github.com/jerepe244-coder/nullpac"
+Repository = "https://github.com/jerepe244-coder/nullpac"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
