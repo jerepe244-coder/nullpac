@@ -1,0 +1,379 @@
+{
+  "dataset": {
+    "name": "PhysioNet EEG Motor Movement/Imagery Dataset (eegmmidb v1.0.0)",
+    "citation": "Schalk et al. (2004), IEEE Trans. Biomed. Eng. 51(6):1034-1043",
+    "subject": "S001",
+    "fs_hz": 160.0,
+    "n_channels": 64,
+    "files": {
+      "S001R01.edf": {
+        "url": "https://physionet.org/files/eegmmidb/1.0.0/S001/S001R01.edf",
+        "local_path": "data/S001R01.edf",
+        "size_mb": 1.2168
+      },
+      "S001R02.edf": {
+        "url": "https://physionet.org/files/eegmmidb/1.0.0/S001/S001R02.edf",
+        "local_path": "data/S001R02.edf",
+        "size_mb": 1.2168
+      }
+    }
+  },
+  "parameters": {
+    "K_spline": 40,
+    "n_bins": 18,
+    "n_iter": 3,
+    "eta": 0.8,
+    "ridge": 0.0001
+  },
+  "windows": {
+    "S001R01_O2_eyes_open_10s": {
+      "n_samples": 1600,
+      "duration_s": 10.0,
+      "low_band_hz": [
+        2.0,
+        6.0
+      ],
+      "high_band_hz": [
+        16.0,
+        45.0
+      ],
+      "M_harm": 12,
+      "mi_raw": 0.004379,
+      "mi_dmi": 0.002708,
+      "mi_static": 0.004244,
+      "mi_nullpac_gn": 0.001116,
+      "attenuation_vs_tort": 3.92,
+      "gn_over_raw_pct": 25.48,
+      "cpu_time_ms": {
+        "tort": {
+          "median_ms": 8.341,
+          "mean_ms": 8.069,
+          "std_ms": 1.754
+        },
+        "dmi": {
+          "median_ms": 8.04,
+          "mean_ms": 7.845,
+          "std_ms": 1.214
+        },
+        "nullpac_static": {
+          "median_ms": 14.074,
+          "mean_ms": 13.93,
+          "std_ms": 2.321
+        },
+        "nullpac_gn": {
+          "median_ms": 18.874,
+          "mean_ms": 19.27,
+          "std_ms": 1.246
+        }
+      }
+    },
+    "S001R01_T9_eyes_open_60s": {
+      "n_samples": 9600,
+      "duration_s": 60.0,
+      "low_band_hz": [
+        1.5,
+        5.0
+      ],
+      "high_band_hz": [
+        15.0,
+        45.0
+      ],
+      "M_harm": 12,
+      "mi_raw": 0.001889,
+      "mi_dmi": 0.001553,
+      "mi_static": 0.001866,
+      "mi_nullpac_gn": 0.000264,
+      "attenuation_vs_tort": 7.16,
+      "gn_over_raw_pct": 13.98,
+      "cpu_time_ms": {
+        "tort": {
+          "median_ms": 9.168,
+          "mean_ms": 9.112,
+          "std_ms": 1.584
+        },
+        "dmi": {
+          "median_ms": 7.633,
+          "mean_ms": 8.266,
+          "std_ms": 1.213
+        },
+        "nullpac_static": {
+          "median_ms": 23.625,
+          "mean_ms": 28.663,
+          "std_ms": 19.088
+        },
+        "nullpac_gn": {
+          "median_ms": 84.821,
+          "mean_ms": 96.46,
+          "std_ms": 29.671
+        }
+      }
+    },
+    "S001R02_Fpz_eyes_closed_30s": {
+      "n_samples": 4800,
+      "duration_s": 30.0,
+      "low_band_hz": [
+        8.0,
+        13.0
+      ],
+      "high_band_hz": [
+        18.0,
+        45.0
+      ],
+      "M_harm": 6,
+      "mi_raw": 0.000705,
+      "mi_dmi": 0.000543,
+      "mi_static": 0.000706,
+      "mi_nullpac_gn": 0.000239,
+      "attenuation_vs_tort": 2.95,
+      "gn_over_raw_pct": 33.9,
+      "cpu_time_ms": {
+        "tort": {
+          "median_ms": 7.803,
+          "mean_ms": 8.426,
+          "std_ms": 1.425
+        },
+        "dmi": {
+          "median_ms": 7.604,
+          "mean_ms": 7.93,
+          "std_ms": 1.387
+        },
+        "nullpac_static": {
+          "median_ms": 14.433,
+          "mean_ms": 19.014,
+          "std_ms": 10.767
+        },
+        "nullpac_gn": {
+          "median_ms": 32.018,
+          "mean_ms": 32.162,
+          "std_ms": 2.542
+        }
+      }
+    },
+    "S001R02_Oz_eyes_closed_alpha_10s": {
+      "n_samples": 1600,
+      "duration_s": 10.0,
+      "low_band_hz": [
+        8.0,
+        13.0
+      ],
+      "high_band_hz": [
+        18.0,
+        45.0
+      ],
+      "M_harm": 6,
+      "mi_raw": 0.000251,
+      "mi_dmi": 5.9e-05,
+      "mi_static": 0.000203,
+      "mi_nullpac_gn": 0.000186,
+      "attenuation_vs_tort": 1.35,
+      "gn_over_raw_pct": 74.0,
+      "cpu_time_ms": {
+        "tort": {
+          "median_ms": 6.231,
+          "mean_ms": 6.801,
+          "std_ms": 0.962
+        },
+        "dmi": {
+          "median_ms": 6.124,
+          "mean_ms": 6.78,
+          "std_ms": 1.349
+        },
+        "nullpac_static": {
+          "median_ms": 11.279,
+          "mean_ms": 11.543,
+          "std_ms": 1.11
+        },
+        "nullpac_gn": {
+          "median_ms": 17.061,
+          "mean_ms": 17.177,
+          "std_ms": 0.677
+        }
+      }
+    },
+    "S001R02_Oz_real_eeg_plus_52hz_pac": {
+      "description": "Real eyes-closed Oz.. EEG (5 x 10 s windows) + phase-coupled 52 Hz gamma burst (0.35*std)",
+      "mean": {
+        "mi_raw": 0.040912,
+        "mi_dmi": 0.041348,
+        "mi_static": 0.040553,
+        "mi_nullpac_gn": 0.038668,
+        "preservation_pct": 94.31,
+        "cpu_time_ms_10s": {
+          "tort": {
+            "median_ms": 6.177,
+            "mean_ms": 6.68,
+            "std_ms": 1.069
+          },
+          "dmi": {
+            "median_ms": 6.917,
+            "mean_ms": 7.233,
+            "std_ms": 1.268
+          },
+          "nullpac_static": {
+            "median_ms": 10.97,
+            "mean_ms": 10.789,
+            "std_ms": 0.943
+          },
+          "nullpac_gn": {
+            "median_ms": 17.226,
+            "mean_ms": 17.741,
+            "std_ms": 1.779
+          }
+        }
+      },
+      "per_window": [
+        {
+          "n_samples": 1600,
+          "duration_s": 10.0,
+          "low_band_hz": [
+            8.0,
+            13.0
+          ],
+          "high_band_hz": [
+            40.0,
+            65.0
+          ],
+          "M_harm": 6,
+          "mi_raw": 0.034514,
+          "mi_dmi": 0.03477,
+          "mi_static": 0.032483,
+          "mi_nullpac_gn": 0.030555,
+          "attenuation_vs_tort": 1.13,
+          "gn_over_raw_pct": 88.53,
+          "window_s": [
+            0,
+            10
+          ],
+          "preservation_pct": 88.53
+        },
+        {
+          "n_samples": 1600,
+          "duration_s": 10.0,
+          "low_band_hz": [
+            8.0,
+            13.0
+          ],
+          "high_band_hz": [
+            40.0,
+            65.0
+          ],
+          "M_harm": 6,
+          "mi_raw": 0.041017,
+          "mi_dmi": 0.041525,
+          "mi_static": 0.042303,
+          "mi_nullpac_gn": 0.040218,
+          "attenuation_vs_tort": 1.02,
+          "gn_over_raw_pct": 98.05,
+          "cpu_time_ms": {
+            "tort": {
+              "median_ms": 6.177,
+              "mean_ms": 6.68,
+              "std_ms": 1.069
+            },
+            "dmi": {
+              "median_ms": 6.917,
+              "mean_ms": 7.233,
+              "std_ms": 1.268
+            },
+            "nullpac_static": {
+              "median_ms": 10.97,
+              "mean_ms": 10.789,
+              "std_ms": 0.943
+            },
+            "nullpac_gn": {
+              "median_ms": 17.226,
+              "mean_ms": 17.741,
+              "std_ms": 1.779
+            }
+          },
+          "window_s": [
+            10,
+            20
+          ],
+          "preservation_pct": 98.05
+        },
+        {
+          "n_samples": 1600,
+          "duration_s": 10.0,
+          "low_band_hz": [
+            8.0,
+            13.0
+          ],
+          "high_band_hz": [
+            40.0,
+            65.0
+          ],
+          "M_harm": 6,
+          "mi_raw": 0.041199,
+          "mi_dmi": 0.041581,
+          "mi_static": 0.040502,
+          "mi_nullpac_gn": 0.039084,
+          "attenuation_vs_tort": 1.05,
+          "gn_over_raw_pct": 94.87,
+          "window_s": [
+            20,
+            30
+          ],
+          "preservation_pct": 94.87
+        },
+        {
+          "n_samples": 1600,
+          "duration_s": 10.0,
+          "low_band_hz": [
+            8.0,
+            13.0
+          ],
+          "high_band_hz": [
+            40.0,
+            65.0
+          ],
+          "M_harm": 6,
+          "mi_raw": 0.046102,
+          "mi_dmi": 0.04688,
+          "mi_static": 0.045718,
+          "mi_nullpac_gn": 0.043912,
+          "attenuation_vs_tort": 1.05,
+          "gn_over_raw_pct": 95.25,
+          "window_s": [
+            30,
+            40
+          ],
+          "preservation_pct": 95.25
+        },
+        {
+          "n_samples": 1600,
+          "duration_s": 10.0,
+          "low_band_hz": [
+            8.0,
+            13.0
+          ],
+          "high_band_hz": [
+            40.0,
+            65.0
+          ],
+          "M_harm": 6,
+          "mi_raw": 0.041729,
+          "mi_dmi": 0.041982,
+          "mi_static": 0.04176,
+          "mi_nullpac_gn": 0.039571,
+          "attenuation_vs_tort": 1.05,
+          "gn_over_raw_pct": 94.83,
+          "window_s": [
+            40,
+            50
+          ],
+          "preservation_pct": 94.83
+        }
+      ]
+    }
+  },
+  "summary": {
+    "real_spurious_attenuation_range_x": [
+      2.95,
+      7.16
+    ],
+    "real_eeg_52hz_pac_preservation_mean_pct": 94.31,
+    "nullpac_gn_median_ms_10s_160hz": 18.874,
+    "nullpac_gn_median_ms_60s_160hz": 84.821
+  }
+}

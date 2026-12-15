@@ -84,6 +84,26 @@ Evaluated on 10 s signals at $f_s = 1000\text{ Hz}$ (`low_band=(4, 9)`, `high_ba
 
 ---
 
+## Real-World Validation (PhysioNet EEG)
+
+Evaluated on public human EEG recordings from the **PhysioNet EEG Motor Movement/Imagery Dataset** (`eegmmidb v1.0.0`, Schalk et al., 2004; Subject `S001`, 64 channels at `fs = 160 Hz`): `S001R01.edf` (eyes open, 1.22 MB) and `S001R02.edf` (eyes closed, 1.22 MB). Reproduce with:
+
+```bash
+python scripts/run_real_validation.py
+```
+
+| Real EEG Recording / Window | Band Pair (Hz) | `M_harm` | Tort MI (`mi_raw`) | dMI (`FiNN`) | NullPAC Static | **NullPAC-GN** | Ratio / Preservation | CPU Median (GN) |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :---: |
+| **`S001R01` `O2..` `[30–40 s]`** (eyes open, 1,600 samples) | `2–6 → 16–45` | `12` | `0.004379` | `0.002708` | `0.004244` | **`0.001116`** | **3.92x** atten. (`25.48%`) | `18.874 ms` |
+| **`S001R01` `T9..` `[0–60 s]`** (eyes open, 9,600 samples) | `1.5–5 → 15–45` | `12` | `0.001889` | `0.001553` | `0.001866` | **`0.000264`** | **7.16x** atten. (`13.98%`) | `84.821 ms` |
+| **`S001R02` `Fpz.` `[0–30 s]`** (eyes closed, 4,800 samples) | `8–13 → 18–45` | `6` | `0.000705` | `0.000543` | `0.000706` | **`0.000239`** | **2.95x** atten. (`33.90%`) | `32.018 ms` |
+| **`S001R02` `Oz..` `[10–20 s]`** (eyes closed alpha, 1,600 samples) | `8–13 → 18–45` | `6` | `0.000251` | `0.000059` | `0.000203` | **`0.000186`** | **1.35x** atten. (`74.00%`) | `17.061 ms` |
+| **`S001R02` `Oz..` + 52 Hz PAC** (5 × 10 s real EEG windows mean) | `8–13 → 40–65` | `6` | `0.040912` | `0.041348` | `0.040553` | **`0.038668`** | **94.31%** preserved | `17.226 ms` |
+
+![Real-World PhysioNet EEG Validation](outputs/fig3_nullpac_real_data.png)
+
+---
+
 ## Honest Scope & Identifiability Limitation
 
 NullPAC-GN removes **every waveform component that is a deterministic periodic function $h(\phi(t))$ of the slow phase** up to harmonic order $M_{\text{harm}}$. This is precisely what makes it eliminate nonsinusoidal sawtooth/arc harmonics cleanly without bandpass distortion.
